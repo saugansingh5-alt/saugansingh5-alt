@@ -13,6 +13,7 @@ I enjoy learning new technologies, building projects, solving problems, and cont
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,aws,git,github,docker,kubernetes,jenkins,terraform,ansible,bash,nginx,prometheus,grafana,gitlab,githubactions" />
 </p>Areas of Interest:
+
 Cloud Computing • Linux Administration • CI/CD • Containerization • Infrastructure as Code • Automation • Monitoring
 
 ---
@@ -20,7 +21,7 @@ Cloud Computing • Linux Administration • CI/CD • Containerization • Infr
 🐍 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,js" />
+  <img src="https://skillicons.dev/icons?i=python,cpp" />
 </p>---
 
 🌐 Frontend Development
@@ -79,6 +80,7 @@ Rama University, Kanpur
 🎓 Education
 
 Bachelor of Computer Applications (BCA)
+
 Rama University, Kanpur, Uttar Pradesh, India
 
 ---
@@ -86,8 +88,8 @@ Rama University, Kanpur, Uttar Pradesh, India
 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saugansingh5-alt&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saugansingh5-alt&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=saugansingh5-alt&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=saugansingh5-alt&layout=compact&theme=tokyonight" height="165" />
 </p>---
 
 🤝 Connect With Me
@@ -101,7 +103,7 @@ Rama University, Kanpur, Uttar Pradesh, India
   </a>
 </p>---
 
-💡 "Learning Today, Building Tomorrow."
+💡 Learning Today, Building Tomorrow.
 
 <p align="center">
   ⭐ Thank you for visiting my profile!
